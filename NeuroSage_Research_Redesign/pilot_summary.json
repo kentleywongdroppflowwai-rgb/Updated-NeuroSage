@@ -1,0 +1,87 @@
+{
+  "edges": [
+    0.58,
+    0.59,
+    0.6,
+    0.61,
+    0.62,
+    0.63,
+    0.64,
+    0.65,
+    0.66,
+    0.67
+  ],
+  "groups": {
+    "Alzheimer's group": {
+      "n": 36,
+      "median": 0.6292576082495107,
+      "min": 0.5978972710229467,
+      "max": 0.6605550367341475,
+      "hist": [
+        0,
+        2,
+        5,
+        5,
+        7,
+        7,
+        6,
+        3,
+        1
+      ]
+    },
+    "Healthy controls": {
+      "n": 29,
+      "median": 0.6178962833275616,
+      "min": 0.5862308669564396,
+      "max": 0.6517315419803844,
+      "hist": [
+        1,
+        5,
+        4,
+        5,
+        3,
+        6,
+        4,
+        1,
+        0
+      ]
+    }
+  },
+  "metrics": {
+    "spectral": {
+      "balanced_accuracy": 0.5780651340996168,
+      "roc_auc": 0.6369731800766283,
+      "tp": 23.0,
+      "fn": 13.0,
+      "tn": 15.0,
+      "fp": 14.0
+    },
+    "spectral_plus_pe": {
+      "balanced_accuracy": 0.5953065134099617,
+      "roc_auc": 0.6580459770114943,
+      "tp": 23.0,
+      "fn": 13.0,
+      "tn": 16.0,
+      "fp": 13.0
+    }
+  },
+  "sample_rate_hz": 500,
+  "windows_per_person": 12,
+  "window_s": 5,
+  "embedding_dimension": 3,
+  "delay_samples": 1,
+  "source": "ds004504 research run supplied by project owner",
+  "exploratory_repeated_splits": {
+    "n": 30,
+    "seeds": "0\u201329",
+    "spectral_median": 0.616139846743295,
+    "spectral_min": 0.5191570881226054,
+    "spectral_max": 0.6853448275862069,
+    "combined_median": 0.6664272030651341,
+    "combined_min": 0.5502873563218391,
+    "combined_max": 0.7092911877394636,
+    "improved": 24,
+    "tied": 3,
+    "worse": 3
+  }
+}
